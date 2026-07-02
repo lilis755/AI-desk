@@ -1,0 +1,21 @@
+{
+  "name": "tutorial-forge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bundle": "esbuild public/editor-source.js --bundle --format=iife --global-name=TutorialForgeEditor --outfile=public/editor.bundle.js",
+    "build": "npm run bundle && node --check server.js",
+    "dev": "node --experimental-sqlite server.js",
+    "start": "node --experimental-sqlite server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "@tiptap/core": "^3.27.1",
+    "@tiptap/pm": "^3.27.1",
+    "@tiptap/starter-kit": "^3.27.1",
+    "esbuild": "^0.28.1"
+  }
+}

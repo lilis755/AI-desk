@@ -1,0 +1,8 @@
+node_modules/
+.env
+.DS_Store
+
+# 用户上传的媒体文件不进仓库（体积大）
+data/uploads/
+
+# 保留 data/ 目录（SQLite 数据库随代码一起部署）
